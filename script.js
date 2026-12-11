@@ -114,3 +114,58 @@
 // promise_all.then((value) => {
 //     console.log (value)
 // })
+
+//async /Await 
+
+// async function ap () {
+//     let delhi = new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             resolve("23 deg ")
+//         }, 1000);
+//     })
+//     let banglore = new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             resolve("24 deg ")
+//         }, 2000);
+//     })
+//     // delhi.then(alert)
+//     // banglore.then(alert)
+//     console.log("Fetching delhi data")
+//     let dl = await delhi
+//     console.log("Done Dl " + dl)
+//     console.log("Fetching banglore data")
+//     let bl = await banglore
+//     console.log("Done Bl " + bl)
+//     return [dl , bl]
+// }
+
+// console.log("welcome to our class")
+// let a = ap()
+// a.then((value) => {
+//     console.log(value)
+// }) 
+
+// Error HANDLING
+
+// setTimeout(() => {
+//     console.log("hello 1")
+// }, 1000);
+// //handling 
+// //try and catch only work syncronic not for future excution
+// try {
+//     console.log(Rahul)
+// } catch (error) {
+//     console.log("Error")
+// }
+// setTimeout(() => {
+//     console.log("hello 2")
+// }, 2000);
+// setTimeout(() => {
+//     console.log("hello 3")
+// }, 3000);
+// setTimeout(() => {
+//     console.log("hello 4")
+// }, 4000);
+// setTimeout(() => {
+//     console.log("hello 5")
+// }, 5000);
