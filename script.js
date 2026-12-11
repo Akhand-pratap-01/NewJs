@@ -169,3 +169,90 @@
 // setTimeout(() => {
 //     console.log("hello 5")
 // }, 5000);
+
+//Errror Object / custom error
+// try {
+//     console.log(rahul)
+// } catch (error) {
+//     console.log(error.name)
+//     console.log(error.message)
+//     console.log(error.stack)
+// }
+
+// custom Error 
+// try {
+//     let a = prompt("Enter our age")
+//     let age = Number.parseInt(a)
+//     if (age > 120) {
+//         throw new Error("This is not True");
+        
+//     }
+//     // throw new ReferenceErrorError("kala");
+// } catch (error) {
+//     console.log(error.name)
+//     console.log(error.message)
+//     console.log(error.stack)
+// }
+
+//the finally clause
+// try {
+//     console.log(program)
+// } catch (error) {
+//     console.log("This is A Error ")
+// }
+// finally{
+//     console.log("this is finally")
+//     //Close the file 
+//     //Exit the Loop
+//     //Write to the Log file
+// }
+// const loadscript = async(src) =>{
+//     return new Promise((resolve, reject) => {
+//         let script = document.createElement("Script")
+//         script.src = src
+//         script.onload = () =>{
+//             resolve(src + " done")
+//         }
+//         document.head.append(script)
+        
+//     })
+// }
+// let a = loadscript("https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js")
+// a.then((value) => {
+//     console.log(value)
+// })
+// const main1 = async () =>{
+//     console.log(new Date().getMilliseconds())
+//     let a = await loadscript("https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js")
+//     console.log(a)
+//     console.log(new Date().getMilliseconds())
+// }
+// main1()
+
+// let p1 = new Promise((resolve, reject) => {
+//     setTimeout(() => {
+//         console.log("hello ")
+//     }, 1000);
+// })
+// let p2 = new Promise((resolve, reject) => {
+//     setTimeout(() => {
+//         console.log("hello 2 ")
+//     }, 1000);
+// })
+// let p3 = new Promise((resolve, reject) => {
+//     setTimeout(() => {
+//         console.log("hello  3")
+//     }, 1000);
+// })
+
+// const run = async()=> {
+//     console.time("run")
+//     let a1 = p1()
+//     let a3 = p2()
+//     let a2 = p3()
+
+//     let all = await Promise.all([a1, a2 , a3])
+//     console.timeEnd("run")
+// }
+
+// run()
