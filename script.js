@@ -23,7 +23,7 @@
 // console.log(sentance)
 // let arr = [1,2,3,4,5,6]
 // for (let i = 0; i < arr.length; i++) {
-//     console.log(arr[i]); 
+//     console.log(arr[i]);
 // }
 // arr.forEach(element => {
 //     let p = element * element;
@@ -76,7 +76,7 @@
 // p1.then(() =>{
 //     console.log("ok");
 // })
-//promise API 
+//promise API
 // let p1 = new Promise((resolve, reject) => {
 //     setTimeout(() => {
 //         resolve("value 1")
@@ -87,7 +87,6 @@
 //     //   reject(new Error("Error") )
 //         resolve("value 3")
 
-      
 //     }, 2000);
 // })
 // let p3 = new Promise((resolve, reject) => {
@@ -115,7 +114,7 @@
 //     console.log (value)
 // })
 
-//async /Await 
+//async /Await
 
 // async function ap () {
 //     let delhi = new Promise((resolve, reject) => {
@@ -143,14 +142,14 @@
 // let a = ap()
 // a.then((value) => {
 //     console.log(value)
-// }) 
+// })
 
 // Error HANDLING
 
 // setTimeout(() => {
 //     console.log("hello 1")
 // }, 1000);
-// //handling 
+// //handling
 // //try and catch only work syncronic not for future excution
 // try {
 //     console.log(Rahul)
@@ -179,13 +178,13 @@
 //     console.log(error.stack)
 // }
 
-// custom Error 
+// custom Error
 // try {
 //     let a = prompt("Enter our age")
 //     let age = Number.parseInt(a)
 //     if (age > 120) {
 //         throw new Error("This is not True");
-        
+
 //     }
 //     // throw new ReferenceErrorError("kala");
 // } catch (error) {
@@ -202,7 +201,7 @@
 // }
 // finally{
 //     console.log("this is finally")
-//     //Close the file 
+//     //Close the file
 //     //Exit the Loop
 //     //Write to the Log file
 // }
@@ -214,7 +213,7 @@
 //             resolve(src + " done")
 //         }
 //         document.head.append(script)
-        
+
 //     })
 // }
 // let a = loadscript("https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js")
@@ -256,3 +255,154 @@
 // }
 
 // run()
+
+//fetch API
+
+// let p = fetch("https://goweather.herokuapp.com/weather/Ny")
+// p.then((responce) => {
+//     console.log(responce.status)
+//     console.log(responce.ok)
+//     return responce.json()
+//     // return responce.text()
+// }).then((value2) => {
+//     console.log(value2)
+// })
+
+//prototype and  __proto__
+
+// let a = {
+//     name2 : "akhand",
+//     language : "js",
+//     run :() => {
+//         alert("self run")
+//     }
+// }
+// console.log(a)
+
+// let p = {
+//     run : () => {
+//         alert("run")
+//     }
+// }
+
+// p.__proto__ = {
+//     name: "jackie"
+// }
+
+// a.__proto__ = p
+// a.run()
+// console.log(a.name)
+
+//classes and objects
+
+// class my {
+//     submit() {
+//         alert(this.name + " : submit on this train " + this.trainno)
+//     }
+//     cancel(){
+//         alert(this.name + " : cancel on this train " + this.trainno)
+//     }
+//     fill(formname , trainno){
+//         this.name = formname,
+//         this.trainno = trainno
+//     }
+// }
+
+// let a = new my()
+// a.fill("akhand ", 121232)
+// let b = new my()
+// b.fill("sumit", 343434)
+// let b2 = new my()
+// b2.fill("sumit", 5545454)
+// a.submit()
+// b.submit()
+// b.cancel()
+// b2.cancel()
+// a.cancel()
+
+// constructor
+// class Railway {
+//     constructor(formname , trainno){
+//         console.log("Constructor Called" + formname + " " + trainno)
+//         this.name = formname,
+//         this.trainno = trainno
+//     }
+
+//     submit() {
+//         alert(this.name + " : Your data submit on this train " + this.trainno)
+//     }
+//     cancel(){
+//         alert(this.name + " : your Train cancel on this train " + this.trainno)
+//     }
+
+// }
+
+// let a = new Railway("akhand ", 121232)
+// // a.fill("akhand ", 121232)
+// let b = new Railway("sumit", 343434)
+// // b.fill("sumit", 343434)
+// let b2 = new Railway("sumit", 5545454)
+// // b2.fill("sumit", 5545454)
+// a.submit()
+// b.submit()
+// b2.submit()
+// b.cancel()
+// b2.cancel()
+// a.cancel()
+// class Railway {
+//   constructor(formname, trainno, address) {
+//     console.log("Constructor Called" + formname + " " + trainno);
+//     ((this.name = formname),
+//       (this.trainno = trainno),
+//       (this.address = address));
+//   }
+
+//   perview() {
+//     alert(this.name + " : Your train " + this.trainno + "And your Address is " + this.address);
+//   }
+//   submit() {
+//     alert(this.name + " : Your data submit on this train " + this.trainno);
+//   }
+//   cancel() {
+//     this.trainno = 0;
+//     alert(this.name + " : your Train cancel on this train no :  " + this.trainno);
+//   }
+// }
+// let a = new Railway("akhand ", 121232, "Vill - tikari , post - tikari");
+// let b = new Railway("sumit", 343434, "vill - something");
+// let b2 = new Railway("sumit", 5545454, "vill - something");
+// a.perview()
+// a.submit()
+// // a.perview()
+// a.cancel()
+// a.perview()
+
+//inheritance & extends 
+
+// class animal {
+//   constructor(name , color ) {
+//     this.name= name 
+//     this.color = color
+//   }
+//   shout(){
+//     console.log(`${this.name} is Shouting ${this.color}`)
+//   }
+//   run(){
+//     console.log(`${this.name} is runing ${this.color}`)
+//   }
+// }
+
+// class monkey extends animal{
+//   eatbanana(){
+//     console.log(`${this.name} is eating banana`)
+//   }
+// }
+
+// let m = new animal("ravi ", "yellow")
+// let m2 = new monkey("dua ", "black")
+// let m3 = new monkey("samay ", "white")
+// m.shout()
+// m2.eatbanana()
+// m3.eatbanana()
+
+//
