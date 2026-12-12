@@ -405,4 +405,143 @@
 // m2.eatbanana()
 // m3.eatbanana()
 
-//
+//method overridding
+// class Employee {
+//   constructor() {
+    
+//     console.log("wriiten constructor")
+//   }
+//   login(){
+//     console.log("Employee Logined")
+//   }
+//   logout(){
+//     console.log("Employee Logouted")
+//   }
+//   requestleave(leaves){
+//     console.log(`Leave is granted ${leaves}`)
+//   }
+// }
+
+// class programmer extends Employee {
+//   constructor(name) {
+//     super(name)
+//     console.log("new constructor")
+//   }
+//   requestcoffe(x){
+//     console.log(`Requested ${x} coffe`)
+//   }
+//   requestleave(leaves){
+//     super.requestleave(4)
+//     console.log("One Extera Leave is Granted")
+//   }
+// }
+
+// let akhand = new programmer ("akhand")
+// akhand.login()
+// akhand.requestleave(5)
+
+
+//overridding with constructor - easy 
+//static method
+// class animal {
+//   constructor(name) {
+//     this.name = animal.capitalize(name)
+//   }
+//   walk(){
+//     console.log("Animal " + this.name + " is walking .")
+//   }
+//   static capitalize(name){
+//     return name.charAt(0).toUpperCase() + name.substr(1, name.length)
+//   }
+// }
+
+// j = new animal("jack")
+// j.walk()
+
+
+// get , set , instanceof
+
+// class animal {
+//   constructor(name ) {
+//     this._name = name  
+//   }
+//   fly(){
+//     console.log("I am Flying")
+//   }
+//   get name(){
+//     return this._name
+//   }
+//   set name(newName) {
+//     this._name = newName 
+//   }
+// }
+
+// class rabbit extends animal {
+//   eatCarrot(){
+//     console.log("Eating Carrot")
+//   }
+// }
+// let a = new rabbit("Bruno")
+// a.fly()
+// console.log(a.name)
+// a.name = "Bunty"
+// console.log(a.name)
+// let c = 56
+
+// console.log(a instanceof animal)
+// console.log(a instanceof rabbit)
+// console.log(c instanceof animal)
+
+//IIFE 
+
+// let a = () => {
+//   return new Promise((resolve, reject) => {
+//     setTimeout(() => {
+//       resolve(878)
+//     }, 4000);
+//   })
+// }
+// (async  () => {
+//   let b = await a()
+//   console.log(b)
+//   let c = await a()
+//   console.log(c)
+//   let d = await a()
+//   console.log(d)
+// })()
+
+// //Destructuring assignment and spread operator
+// let arr = [1,2,3,4,55,44,34]
+// let [a,b,c ,d , ...rest] = arr
+// console.log(a,b,c,d,rest)
+
+// let arr = { a : 21 , b : 23}
+// let {a ,b} = arr
+// console.log (a,b)
+
+
+//spread
+
+// let arr = [24,6,10]
+// let a = {...arr}
+// // console.log(a)
+
+// function sum (a, b, c) {
+//   return (a+b+c)
+// }
+// console.log(sum(...arr))
+
+// let object = {
+//   name : "akhand",
+//   company : "XYZ",
+//   address : "AABBCC"
+// }
+
+// console.log({...object, name: "karan" , company: "DDY"})
+
+
+//local and global scope
+
+//block scope - function scope - global scope
+
+// closures
